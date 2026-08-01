@@ -1,0 +1,6 @@
+{
+  "name": "SBET77 - Online Casino",
+  "description": "SBET77 fake online casino with Blackjack, Slots, Aviamaster, Poker, Roulette & Mines. Admin controls locked exclusively to aintlife9@gmail.com.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
